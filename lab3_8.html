@@ -1,0 +1,25 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Приклад функції з arguments</title>
+	</head>	
+	<body>
+		<script>
+			function average(a, b, c, d) {
+				if (arguments.length > 4) {
+					alert("Увага! Передано більше 4 аргументів");
+				}
+				let sum = 0;
+				for (let i = 0; i < arguments.length; i++) {
+					sum += arguments[i];
+				}
+				return sum / arguments.length;
+			}
+
+			document.write("Середнє (2, 4) = ", average(2, 4), "<br>");
+			document.write("Середнє (5, 10, 15) = ", average(5, 10, 15), "<br>");
+			document.write("Середнє (3, 6, 9, 12, 15) = ", average(3, 6, 9, 12, 15));
+		</script>
+	</body>
+</html>

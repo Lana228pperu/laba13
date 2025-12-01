@@ -1,0 +1,27 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Приклад valueOf()</title>
+	</head>	
+	<body>
+		<script>
+			// Змінна-число
+			let num = 10;
+
+			// Функція, що повертає подвоєне значення
+			function double(x) {
+				return x * 2;
+			}
+
+			// Використання valueOf() для числа
+			document.write("Значення числа num: " + num.valueOf() + "<br>");
+
+			// Використання valueOf() для функції (повертає текст коду функції)
+			document.write("Значення функції double:<br>" + double.valueOf() + "<br>");
+
+			// Виклик функції для наочності
+			document.write("Результат double(5) = " + double(5));
+		</script>
+	</body>
+</html>

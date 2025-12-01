@@ -1,0 +1,22 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Приклад функції</title>
+	</head>	
+	<body>
+		<script>
+			"use strict";
+
+			// Функція з параметром за замовчуванням + колір тексту
+			function showText(txt, size = 16, color = "black") {
+				document.write(`<div style="font-size:${size}pt; color:${color}">${txt}</div>`);
+			}
+
+			showText("Великий червоний текст", 32, "red");
+			showText("Стандартний чорний текст");
+			showText("Маленький синій текст", 10, "blue");
+			showText("Зелений текст середнього розміру", 20, "green");
+		</script>
+	</body>
+</html>

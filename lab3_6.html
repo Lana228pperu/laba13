@@ -1,0 +1,23 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Приклад користувацьких функцій</title>
+	</head>	
+	<body>
+		<script>
+			// Функція, що обчислює куб числа
+			function cube(x) {
+				return x * x * x;
+			}
+
+			// Функція, яка приймає іншу функцію як параметр
+			function calculate(value, func) {
+				return func(value) + value + 10;
+			}
+
+			let result = calculate(3, cube);
+			document.write("<h2>Результат = ", result, "</h2>");
+		</script>
+	</body>
+</html>
